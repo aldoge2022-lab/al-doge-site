@@ -1,4 +1,5 @@
 [build]
+  command = "node scripts/write-netlify-build-identity.cjs"
   publish = "."
 
 [functions]
