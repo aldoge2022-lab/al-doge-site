@@ -2,7 +2,7 @@
   "pizze": [
     {
       "nome": "4 Formaggi",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -18,7 +18,7 @@
     },
     {
       "nome": "4 Stagioni",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -36,7 +36,7 @@
     },
     {
       "nome": "8 Gusti",
-      "prezzo": 10,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -57,7 +57,7 @@
     },
     {
       "nome": "Alberto",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -75,7 +75,7 @@
     },
     {
       "nome": "Alex",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -93,7 +93,7 @@
     },
     {
       "nome": "Amalfi",
-      "prezzo": 9.5,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -111,7 +111,7 @@
     },
     {
       "nome": "Autunno",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -128,7 +128,7 @@
     },
     {
       "nome": "Boscaiola",
-      "prezzo": 8.5,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -146,7 +146,7 @@
     },
     {
       "nome": "Braccio di Ferro",
-      "prezzo": 7.5,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -162,7 +162,7 @@
     },
     {
       "nome": "Bresaola Rucola e Grana",
-      "prezzo": 9,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -179,7 +179,7 @@
     },
     {
       "nome": "Brie Rucola e Noci",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -197,7 +197,7 @@
     },
     {
       "nome": "Bufala",
-      "prezzo": 9,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -212,7 +212,7 @@
     },
     {
       "nome": "Calzone",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -228,7 +228,7 @@
     },
     {
       "nome": "Capricciosa",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -245,7 +245,7 @@
     },
     {
       "nome": "Carbonara",
-      "prezzo": 9,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -264,7 +264,7 @@
     },
     {
       "nome": "Carciofina",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -281,7 +281,7 @@
     },
     {
       "nome": "Chips",
-      "prezzo": 6.5,
+      "prezzo": 7,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -296,7 +296,7 @@
     },
     {
       "nome": "Columbia",
-      "prezzo": 9.5,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -312,7 +312,7 @@
     },
     {
       "nome": "Contadina",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -329,7 +329,7 @@
     },
     {
       "nome": "Crudo e Stracchino",
-      "prezzo": 8.5,
+      "prezzo": 11,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -345,7 +345,7 @@
     },
     {
       "nome": "Dama Bianca",
-      "prezzo": 5.5,
+      "prezzo": 6,
       "ingredienti": [
         "mozzarella",
         "origano"
@@ -358,7 +358,7 @@
     },
     {
       "nome": "Deliziosa",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -375,7 +375,7 @@
     },
     {
       "nome": "Diavola",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -391,7 +391,7 @@
     },
     {
       "nome": "Doge",
-      "prezzo": 9.5,
+      "prezzo": 11,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -411,7 +411,7 @@
     },
     {
       "nome": "Estate",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -428,7 +428,7 @@
     },
     {
       "nome": "Fresca",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -445,7 +445,7 @@
     },
     {
       "nome": "Frico",
-      "prezzo": 9,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -462,7 +462,7 @@
     },
     {
       "nome": "Friulana",
-      "prezzo": 9,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -478,7 +478,7 @@
     },
     {
       "nome": "Frutti di Mare",
-      "prezzo": 9,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -495,7 +495,7 @@
     },
     {
       "nome": "Genovese",
-      "prezzo": 9.5,
+      "prezzo": 10.5,
       "ingredienti": [
         "mozzarella",
         "pesto alla genovese",
@@ -512,7 +512,7 @@
     },
     {
       "nome": "Inverno",
-      "prezzo": 7.5,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -528,7 +528,7 @@
     },
     {
       "nome": "Jasmine",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -544,7 +544,7 @@
     },
     {
       "nome": "La Greca",
-      "prezzo": 7.5,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -560,7 +560,7 @@
     },
     {
       "nome": "Manuel",
-      "prezzo": 10,
+      "prezzo": 11.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -579,7 +579,7 @@
     },
     {
       "nome": "Margherita",
-      "prezzo": 6,
+      "prezzo": 6.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -593,7 +593,7 @@
     },
     {
       "nome": "Mari e Monti",
-      "prezzo": 10,
+      "prezzo": 11,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -624,7 +624,7 @@
     },
     {
       "nome": "Meridione",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "mozzarella",
         "friarielli",
@@ -639,7 +639,7 @@
     },
     {
       "nome": "Montanara",
-      "prezzo": 9.5,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -657,7 +657,7 @@
     },
     {
       "nome": "Napoletana",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -674,7 +674,7 @@
     },
     {
       "nome": "Nicolo",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -691,7 +691,7 @@
     },
     {
       "nome": "Nik",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -708,7 +708,7 @@
     },
     {
       "nome": "Nirvana",
-      "prezzo": 10,
+      "prezzo": 11,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -726,7 +726,7 @@
     },
     {
       "nome": "Noci Rucola e Mascarpone",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -744,7 +744,7 @@
     },
     {
       "nome": "Norvegia",
-      "prezzo": 9.5,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -762,7 +762,7 @@
     },
     {
       "nome": "Panna e Speck",
-      "prezzo": 8.5,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -778,7 +778,7 @@
     },
     {
       "nome": "Parmigiana",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -794,7 +794,7 @@
     },
     {
       "nome": "Philadelphia e Speck",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -810,7 +810,7 @@
     },
     {
       "nome": "Primavera",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -825,7 +825,7 @@
     },
     {
       "nome": "Primo Amore",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -841,7 +841,7 @@
     },
     {
       "nome": "Prosciutto",
-      "prezzo": 7.5,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -856,7 +856,7 @@
     },
     {
       "nome": "Prosciutto e Funghi",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -872,7 +872,7 @@
     },
     {
       "nome": "Pugliese",
-      "prezzo": 6.5,
+      "prezzo": 7.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -887,7 +887,7 @@
     },
     {
       "nome": "Puttanesca",
-      "prezzo": 8,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -905,7 +905,7 @@
     },
     {
       "nome": "Rea",
-      "prezzo": 9,
+      "prezzo": 9.5,
       "ingredienti": [
         "mozzarella",
         "pancetta",
@@ -922,7 +922,7 @@
     },
     {
       "nome": "Romana",
-      "prezzo": 7.5,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -954,7 +954,7 @@
     },
     {
       "nome": "San Daniele",
-      "prezzo": 9,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -969,7 +969,7 @@
     },
     {
       "nome": "San Daniele e Burrata",
-      "prezzo": 10,
+      "prezzo": 11,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -985,7 +985,7 @@
     },
     {
       "nome": "Sara",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1002,7 +1002,7 @@
     },
     {
       "nome": "Sfiziosa",
-      "prezzo": 9,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1037,7 +1037,7 @@
     },
     {
       "nome": "Souffle",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1054,7 +1054,7 @@
     },
     {
       "nome": "Stracchinella",
-      "prezzo": 9,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1071,7 +1071,7 @@
     },
     {
       "nome": "Texana",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1089,7 +1089,7 @@
     },
     {
       "nome": "Tirolese",
-      "prezzo": 8,
+      "prezzo": 9,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1106,7 +1106,7 @@
     },
     {
       "nome": "Tonno e Cipolla",
-      "prezzo": 7.5,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1123,7 +1123,7 @@
     },
     {
       "nome": "Valtellina",
-      "prezzo": 9,
+      "prezzo": 10.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1141,7 +1141,7 @@
     },
     {
       "nome": "Vegetariana",
-      "prezzo": 8.5,
+      "prezzo": 9.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1159,7 +1159,7 @@
     },
     {
       "nome": "Verdure",
-      "prezzo": 9,
+      "prezzo": 10,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1179,7 +1179,7 @@
     },
     {
       "nome": "Viennese",
-      "prezzo": 7,
+      "prezzo": 8,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
@@ -1194,7 +1194,7 @@
     },
     {
       "nome": "Viennese e Patatine",
-      "prezzo": 7.5,
+      "prezzo": 8.5,
       "ingredienti": [
         "pomodoro",
         "mozzarella",
