@@ -3,7 +3,7 @@ const fetch = require("node-fetch");
 
 const CHOICES = ["Doge", "San Daniele e Burrata", "Boscaiola"];
 const ALLOWED_CHOICES = new Set(CHOICES);
-const PROMOTION_NAME = "Giovedì del Doge";
+const PROMOTION_NAME = "Mercoledì del Doge | Giro 2026-12-04";
 
 function jsonResponse(statusCode, payload) {
   return {

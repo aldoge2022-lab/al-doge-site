@@ -1,6 +1,6 @@
 const fetch = require("node-fetch");
 
-const PROMOTION_NAME = "Giovedì del Doge";
+const PROMOTION_NAME = "Mercoledì del Doge | Giro 2026-12-04";
 const ALLOWED = new Set(["Doge", "San Daniele e Burrata", "Boscaiola"]);
 
 function json(statusCode, payload) {
