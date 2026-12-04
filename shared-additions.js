@@ -3,7 +3,7 @@
     {
       key: 'verdure',
       label: 'Verdure',
-      surcharge: 1.5,
+      surcharge: 1,
       ingredients: Object.freeze([
         'Funghi freschi', 'Funghi porcini', 'Carciofi', 'Peperoni', 'Cipolla', 'Patate al forno',
         'Patatine', 'Rucola', 'Pomodorini', 'Zucchine', 'Spinaci', 'Radicchio di Treviso',

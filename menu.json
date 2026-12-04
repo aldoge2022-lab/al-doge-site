@@ -1228,13 +1228,13 @@
   "bevande": [
     {
       "nome": "Acqua naturale 0.75L",
-      "prezzo": 2,
+      "prezzo": 2.5,
       "kcal": 0,
       "categoria": "leggera"
     },
     {
       "nome": "Acqua frizzante 0.75L",
-      "prezzo": 2,
+      "prezzo": 2.5,
       "kcal": 0,
       "categoria": "leggera"
     },
@@ -1419,10 +1419,10 @@
       "sovrapprezzo": 0
     },
     "riso": {
-      "sovrapprezzo": 1.5
+      "sovrapprezzo": 2
     },
     "kamut": {
-      "sovrapprezzo": 1.5
+      "sovrapprezzo": 2
     }
   }
 }

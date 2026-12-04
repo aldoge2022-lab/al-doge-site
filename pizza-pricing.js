@@ -6,12 +6,12 @@
 
   const DOUGH_SURCHARGES = Object.freeze({
     normale: 0,
-    'farina-di-riso': 1.5,
-    kamut: 1.5
+    'farina-di-riso': 2,
+    kamut: 2
   });
 
   const EXTRA_SURCHARGES = Object.freeze({
-    verdure: 1.5,
+    verdure: 1,
     affettati: 2,
     'burrata-bufala': 3
   });

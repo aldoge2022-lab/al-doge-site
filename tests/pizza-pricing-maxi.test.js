@@ -18,7 +18,7 @@ test('dough and extras are summed separately after base and maxi', () => {
     extras: ['verdure', 'affettati', 'burrata-bufala']
   });
 
-  // 6.00 + 5.00 + 1.50 + 1.50 + 2.00 + 3.00
+  // 6.00 + 5.00 + 2.00 + 1.00 + 2.00 + 3.00
   assert.equal(finalPrice, 19);
 });
 
@@ -32,4 +32,11 @@ test('variant labels preserve format, dough and extras for cart storage', () => 
   assert.equal(labels.format, 'Maxi');
   assert.equal(labels.dough, 'Kamut');
   assert.deepEqual(labels.extras, ['Burrata / bufala', 'Affettati']);
+});
+
+test('both special doughs are 2 euro above the base price', () => {
+  for (const dough of ['farina-di-riso', 'kamut']) {
+    assert.equal(PizzaPricing.calculateFinalPizzaPrice(6.5, { dough }), 8.5);
+  }
+  assert.equal(PizzaPricing.calculateFinalPizzaPrice(6.5, { extras: ['verdure'] }), 7.5);
 });

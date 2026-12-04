@@ -172,6 +172,7 @@
     <section class="panel">
       <h1>Gestione Tavoli e Conti</h1>
       <p class="subtitle" id="catalog-meta">Catalogo in caricamento...</p>
+      <p class="subtitle">Supplementi in cassa: impasto Kamut, impasto di riso o mozzarella senza lattosio +2,00 € ciascuno.</p>
       <div class="controls">
         <select id="table-select"></select>
         <input id="search-input" type="search" placeholder="Cerca pizza o ingrediente">
@@ -236,7 +237,7 @@
       { key: 'affettati', label: 'Affettati', ingredients: ['Prosciutto cotto', 'Prosciutto crudo San Daniele', 'Bresaola', 'Speck', 'Pancetta', 'Salamino piccante', 'Wurstel', 'Salsiccia', 'Salame dolce', "Petto d'oca", 'Acciughe', 'Tonno', 'Salmone', 'Salmone affumicato', 'Gamberetti', 'Frutti di mare'] },
       { key: 'burrata-bufala', label: 'Burrata / bufala', ingredients: ['Burrata', 'Mozzarella di bufala'] }
     ];
-    const FALLBACK_ADDITION_SURCHARGES = { verdure: 1.5, affettati: 2, 'burrata-bufala': 3 };
+    const FALLBACK_ADDITION_SURCHARGES = { verdure: 1, affettati: 2, 'burrata-bufala': 3 };
 
     const state = {
       pizzaCatalog: [],
