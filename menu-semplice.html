@@ -40,5 +40,6 @@ function render(){const q=document.getElementById('search').value.trim().toLower
 async function load(){try{const response=await fetch('/.netlify/functions/catalog');const data=await response.json();pizzas=Array.isArray(data.pizzas)?data.pizzas:Array.isArray(data.items)?data.items:[];render();updateCartBadge()}catch(e){document.getElementById('menu').innerHTML='<div class="error">Errore nel caricamento del menù.</div>'}}
 document.getElementById('search').addEventListener('input',()=>{activeCategory='Tutte';render()});load();updateCartBadge();
 </script>
+<script defer src="/site-metrics.js" data-page="menu"></script>
 </body>
 </html>
