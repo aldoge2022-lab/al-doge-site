@@ -21,6 +21,7 @@
     const url = '/.netlify/functions/site-metric?event='+encodeURIComponent(event)+'&page='+encodeURIComponent(page)+(channel?'&source='+encodeURIComponent(channel):'');
     try { fetch(url,{method:'POST',keepalive:true,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'}).catch(()=>{}); } catch {}
   }
+  count('page_open');
   const channel=source(); if(channel) count('landing',channel);
   document.addEventListener('click',e=>{
     if(!e.isTrusted) return;
